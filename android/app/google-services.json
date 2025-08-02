@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "83325745013",
+    "project_id": "chatapp-43e32",
+    "storage_bucket": "chatapp-43e32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:83325745013:android:ba23007c143c4954d9c53c",
+        "android_client_info": {
+          "package_name": "al.alkadi.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdFbTtmM65TQVwSXFc6uw5NfPhDGfzwYw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
